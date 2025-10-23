@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fadmin\u002Fdashboard\u002Ftickets\u002F[id]","\u002Fhelpdesk\u002Fknowledge-base\u002F[id]","\u002Fhelpdesk\u002Fmy-ticket\u002F[id]","\u002Fhelpdesk\u002Fticket\u002F[id]","\u002Fsuper-admin\u002Fdashboard\u002Ftickets\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
