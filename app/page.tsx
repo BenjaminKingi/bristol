@@ -58,7 +58,7 @@ function LoginContent() {
                 </div>
                 <h1 className="text-xl font-bold text-gray-800 mb-2">BRISTOL PARK HOSPITAL</h1>
                 <p className="text-gray-600 text-sm">Welcome to Design Community</p>
-                <p className="text-gray-500 text-sm mt-1">Use your credentials to log into your account. <span className="text-blue-600 font-medium">Admin</span></p>
+                <p className="text-gray-500 text-sm mt-1">Use your credentials to log into your account. <span className="text-blue-600 font-medium">Admin | Staff</span></p>
               </div>
 
               {/* Success Message */}
@@ -182,7 +182,7 @@ function LoginContent() {
           {/* Right Side - Image */}
           <div className="flex-1 relative">
             <img
-              src="https://readdy.ai/api/search-image?query=Professional%20African%20doctor%20in%20white%20coat%20with%20stethoscope%20smiling%20warmly%20at%20camera%2C%20wearing%20patterned%20shirt%20under%20medical%20coat%2C%20hospital%20setting%20background%2C%20medical%20professional%20portrait%2C%20clean%20modern%20healthcare%20environment%2C%20natural%20lighting%2C%20confident%20and%20approachable%20demeanor&width=600&height=800&seq=bristol-doctor-login-compact&orientation=portrait"
+              src="/images/assets/signin.jpg"
               alt="Bristol Park Hospital Doctor"
               className="w-full h-full object-cover object-top"
             />
